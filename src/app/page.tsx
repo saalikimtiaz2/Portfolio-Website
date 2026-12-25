@@ -6,7 +6,7 @@ import Experience from "@/containers/Experience";
 import Hero from "@/containers/Hero";
 import Projects from "@/containers/Projects";
 import Services from "@/containers/Services";
-import TechStack from "@/containers/TechStack";
+// import TechStack from "@/containers/TechStack";
 import Testimonials from "@/containers/Testimonials";
 import {
   ProfileType,
