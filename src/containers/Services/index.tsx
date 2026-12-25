@@ -56,14 +56,6 @@ function Services({ profile }: { profile: ProfileType }) {
               <p className="mt-3 text-sm leading-relaxed text-ink-600 dark:text-ink-400">
                 {service.subtitle}
               </p>
-
-              <span className="mt-8 inline-flex items-center gap-1.5 text-xs font-medium text-ink-500 transition-colors duration-200 group-hover:text-ink-950 dark:group-hover:text-ink-50">
-                Learn more
-                <HiArrowUpRight
-                  className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
-                  aria-hidden
-                />
-              </span>
             </motion.article>
           ))}
         </div>
