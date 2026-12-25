@@ -50,7 +50,7 @@ const Home = async () => {
       />
       <Experience jobs={jobs} resumeURL={currentProfile.resumeURL} />
       <Services profile={currentProfile} />
-      <TechStack profile={currentProfile} />
+      {/* <TechStack profile={currentProfile} /> */}
       <Projects projects={projects} profile={currentProfile} />
       <Testimonials testimonials={testimonials} />
       <Contact />
